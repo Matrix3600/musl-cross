@@ -7,6 +7,6 @@
 # package supported by crosstool-NG is used.
 #
 gmp-*.tar.xz | https://ftpmirror.gnu.org/gmp
-isl-*.tar.xz | https://libisl.sourceforge.io
+isl-*.tar.xz | https://downloads.sourceforge.net/sourceforge/libisl
 linux-6.1.*.tar.xz | https://cdn.kernel.org/pub/linux/kernel/v6.x
 musl-*.tar.gz | https://musl.libc.org/releases https://sources.buildroot.net/musl
