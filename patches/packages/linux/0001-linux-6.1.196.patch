@@ -12,21 +12,21 @@ index 57fff673..00000000
 -sha1 linux-6.1.189.tar.gz a92863f48733614c4c95dbe24783a6556461cc96
 -sha256 linux-6.1.189.tar.gz 7385d341c80b79d1da34658bb21652d552ba25ac1d65f453bb48c39d9536b87c
 -sha512 linux-6.1.189.tar.gz d5b6e1c291b73c8cae563eb4c93b11d055b3be2b158f2ebbaa331f89cd12f0f965c83aefff5816b74a14038c110f2d5b5294ef7a110ddb888b0bdb5648189a30
-diff --git a/packages/linux/6.1.193/chksum b/packages/linux/6.1.193/chksum
+diff --git a/packages/linux/6.1.196/chksum b/packages/linux/6.1.196/chksum
 new file mode 100644
-index 00000000..9bf348ed
+index 00000000..4113ca81
 --- /dev/null
-+++ b/packages/linux/6.1.193/chksum
++++ b/packages/linux/6.1.196/chksum
 @@ -0,0 +1,8 @@
-+md5 linux-6.1.193.tar.xz ff0801370687462381cf41fb79385f6d
-+sha1 linux-6.1.193.tar.xz 338ffac5193f067f269115451c4a57c19080ca9d
-+sha256 linux-6.1.193.tar.xz e47276bbbc8aa191c5421ff2f6e0da87e25073042bc242e4afb1e53ab4ddcd80
-+sha512 linux-6.1.193.tar.xz 6967a264510530a67402d073b689f08f1fcf8a5db5651a3374d738727d7c8c000d7b264c26c57d2dda80770c7c6f65897767a35777e395bbf4deaf6105bb81e9
-+md5 linux-6.1.193.tar.gz 755885b51c85477e4b12fcb1f00c45fc
-+sha1 linux-6.1.193.tar.gz bba0d920996107c3441a10fa655ab42c5e09a82d
-+sha256 linux-6.1.193.tar.gz 44e091a04231ece4d30645167bc3e19dab79ba2a4ab31b8134a51c4c9bd1ee2b
-+sha512 linux-6.1.193.tar.gz 367d272c99db75badac129474fa1a346f214c32808fdd8ad735df3bed42d87cee19854900e9c79929b21bd8a046e213cd6c56fe32abb125ff08acb8361621801
-diff --git a/packages/linux/6.1.189/version.desc b/packages/linux/6.1.193/version.desc
++md5 linux-6.1.196.tar.xz 1b85bbe5564353ab750ba0d252f6dc13
++sha1 linux-6.1.196.tar.xz 08e3220559300e28106aa4d2da87b88003eb7582
++sha256 linux-6.1.196.tar.xz b344a808ebdd09b5fe3395c21f26b11db7579f3d424e2688e49b75d93d202e5c
++sha512 linux-6.1.196.tar.xz 1bf424a0fb33508cb701df7b0dc37212cc77579dbccea3fa57c0c4010393aeb5942c50bf66fc51be878db69b216e52e8b2de6907dcf17bb0981ada9016171ef1
++md5 linux-6.1.196.tar.gz 79923d8a386c93247e8d8d1a1d61eaa1
++sha1 linux-6.1.196.tar.gz b419ab7add446b3a4e683a1ad898a447c744a8e3
++sha256 linux-6.1.196.tar.gz 316be2a467631aea7eb9f33e08861bb3c17c70f15a1d90b1501ce6a8f984d7cf
++sha512 linux-6.1.196.tar.gz b30795e6e121193a8b298cdbc931e427ce3f3a30764e697bed708f685012fe5e09601fc83af173a3b7406c499038db976ec58ae4b203ce006d63044cd5c13c88
+diff --git a/packages/linux/6.1.189/version.desc b/packages/linux/6.1.196/version.desc
 similarity index 100%
 rename from packages/linux/6.1.189/version.desc
-rename to packages/linux/6.1.193/version.desc
+rename to packages/linux/6.1.196/version.desc
