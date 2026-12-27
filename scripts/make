@@ -79,8 +79,9 @@ function install_packages
 			packages="${packages} \
 				bash \
 				binutils \
-				gnu-sed \
 				gettext \
+				gnu-sed \
+				gpatch \
 				libelf \
 				libtool \
 				ncurses \
@@ -101,6 +102,7 @@ function install_packages
 
 			local brew_prefix="$(brew --prefix)"
 			export PATH="${PATH}:${brew_prefix}/opt/binutils/bin"
+			PATH="${brew_prefix}/opt/gpatch/libexec/gnubin:${PATH}"
 			;;
 	esac
 }
