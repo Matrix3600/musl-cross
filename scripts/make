@@ -67,43 +67,43 @@ function install_packages
 		wget \
 	"
 	case $system in
-		linux)
-			packages="${packages} \
-				g++ \
-				libncurses-dev \
-				libtool-bin \
-				patch \
-				xz-utils \
-			" ;;
-		macos)
-			packages="${packages} \
-				bash \
-				binutils \
-				gettext \
-				gnu-sed \
-				gpatch \
-				libelf \
-				libtool \
-				ncurses \
-				readline \
-				xz \
-				zstd \
-			" ;;
+	linux)
+		packages="${packages} \
+			g++ \
+			libncurses-dev \
+			libtool-bin \
+			patch \
+			xz-utils \
+		" ;;
+	macos)
+		packages="${packages} \
+			bash \
+			binutils \
+			gettext \
+			gnu-sed \
+			gpatch \
+			libelf \
+			libtool \
+			ncurses \
+			readline \
+			xz \
+			zstd \
+		" ;;
 	esac
 
 	case $system in
-		linux)
-			sudo apt-get update
-			sudo apt-get install -y --no-install-recommends $packages
-			;;
-		macos)
-			brew update
-			brew install --quiet $packages
+	linux)
+		sudo apt-get update
+		sudo apt-get install -y --no-install-recommends $packages
+		;;
+	macos)
+		brew update
+		brew install --quiet $packages
 
-			local brew_prefix="$(brew --prefix)"
-			export PATH="${PATH}:${brew_prefix}/opt/binutils/bin"
-			PATH="${brew_prefix}/opt/gpatch/libexec/gnubin:${PATH}"
-			;;
+		local brew_prefix="$(brew --prefix)"
+		export PATH="${PATH}:${brew_prefix}/opt/binutils/bin"
+		PATH="${brew_prefix}/opt/gpatch/libexec/gnubin:${PATH}"
+		;;
 	esac
 }
 

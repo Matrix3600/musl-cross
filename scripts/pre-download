@@ -174,15 +174,15 @@ function install_packages
 
 	local packages="git wget"
 	case $system in
-		linux)
-			packages="${packages} patch"
-			sudo apt-get update
-			sudo apt-get install -y --no-install-recommends $packages
+	linux)
+		packages="${packages} patch"
+		sudo apt-get update
+		sudo apt-get install -y --no-install-recommends $packages
 		;;
-		macos)
-			packages="${packages} bash"
-			brew update
-			brew install --quiet $packages
+	macos)
+		packages="${packages} bash"
+		brew update
+		brew install --quiet $packages
 		;;
 	esac
 }

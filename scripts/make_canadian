@@ -159,26 +159,26 @@ function get_host_toolchain
 	local build
 	build="$(get_build_machine_type)"
 	case $build in
-		linux-x64|linux-arm64) ;;
-		*)
-			echo "[ERROR] Build machine not supported (${build})." >&2
-			return 1
-			;;
+	linux-x64|linux-arm64) ;;
+	*)
+		echo "[ERROR] Build machine not supported (${build})." >&2
+		return 1
+		;;
 	esac
 	local arch="${build##*-}"
 	local name="${build}_${HOST}.tar.xz"
 	if [ ! -f "$name" ]; then
 		local url=""
 		case $HOST in
-			*-gnu)
-				url="${CROSS_GNU_URL}/gnu-cross/releases/download/${arch}-${CROSS_GNU_VER}/${name}"
-				;;
-			*-musl)
-				url="${CROSS_MUSL_URL}/musl-cross/releases/download/${arch}-${CROSS_MUSL_VER}/${name}"
-				;;
-			*-mingw32)
-				url="${CROSS_MINGW_URL}/mingw-cross/releases/download/${arch}-${CROSS_MINGW_VER}/${name}"
-				;;
+		*-gnu)
+			url="${CROSS_GNU_URL}/gnu-cross/releases/download/${arch}-${CROSS_GNU_VER}/${name}"
+			;;
+		*-musl)
+			url="${CROSS_MUSL_URL}/musl-cross/releases/download/${arch}-${CROSS_MUSL_VER}/${name}"
+			;;
+		*-mingw32)
+			url="${CROSS_MINGW_URL}/mingw-cross/releases/download/${arch}-${CROSS_MINGW_VER}/${name}"
+			;;
 		esac
 		if ! wget -nv -nc -T 120 --tries=20 "$url"; then
 			echo "[ERROR] Host not supported (${HOST})." >&2
