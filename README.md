@@ -14,33 +14,33 @@ These [ready-to-use](https://github.com/Matrix3600/musl-cross/releases) toolchai
 
 | Target                         | Kernel  | Binutils | GCC    | Musl   | Mold   |
 |--------------------------------|:-------:|:--------:|:------:|:------:|:------:|
-| aarch64-unknown-linux-musl     | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| arm-unknown-linux-musleabi     | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| arm-unknown-linux-musleabihf   | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| armv7-unknown-linux-musleabi   | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| armv7-unknown-linux-musleabihf | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| i586-unknown-linux-musl        | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| i686-unknown-linux-musl        | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| loongarch64-unknown-linux-musl | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| m68k-unknown-linux-musl        | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| microblaze-xilinx-linux-musl   | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
-| microblazeel-xilinx-linux-musl | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
-| mips-unknown-linux-musl        | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
-| mips-unknown-linux-muslsf      | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
-| mipsel-unknown-linux-musl      | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
-| mipsel-unknown-linux-muslsf    | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
-| mips64-unknown-linux-musl      | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
-| mips64el-unknown-linux-musl    | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
-| or1k-unknown-linux-musl        | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
-| powerpc-unknown-linux-musl     | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| powerpcle-unknown-linux-musl   | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| powerpc64-unknown-linux-musl   | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| powerpc64le-unknown-linux-musl | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| riscv32-unknown-linux-musl     | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| riscv64-unknown-linux-musl     | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| s390x-ibm-linux-musl           | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| sh4-multilib-linux-musl        | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
-| x86_64-unknown-linux-musl      | 6.1.196 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| aarch64-unknown-linux-musl     | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| arm-unknown-linux-musleabi     | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| arm-unknown-linux-musleabihf   | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| armv7-unknown-linux-musleabi   | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| armv7-unknown-linux-musleabihf | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| i586-unknown-linux-musl        | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| i686-unknown-linux-musl        | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| loongarch64-unknown-linux-musl | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| m68k-unknown-linux-musl        | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| microblaze-xilinx-linux-musl   | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
+| microblazeel-xilinx-linux-musl | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
+| mips-unknown-linux-musl        | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
+| mips-unknown-linux-muslsf      | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
+| mipsel-unknown-linux-musl      | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
+| mipsel-unknown-linux-muslsf    | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
+| mips64-unknown-linux-musl      | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
+| mips64el-unknown-linux-musl    | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
+| or1k-unknown-linux-musl        | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | N/A    |
+| powerpc-unknown-linux-musl     | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| powerpcle-unknown-linux-musl   | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| powerpc64-unknown-linux-musl   | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| powerpc64le-unknown-linux-musl | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| riscv32-unknown-linux-musl     | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| riscv64-unknown-linux-musl     | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| s390x-ibm-linux-musl           | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| sh4-multilib-linux-musl        | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
+| x86_64-unknown-linux-musl      | 6.1.197 | 2.47     | 16.2.0 | 1.2.6  | 2.42.1 |
 
 ## How to use
 
@@ -48,7 +48,7 @@ Download the tarball from the [release page](https://github.com/Matrix3600/musl-
 Choose the one that corresponds to the `host` system on which the toolchain will run, and the `target` for which you want to generate executables (from the list above).
 
 The tarball names are `<host>.<target>.tar.xz` for Linux,
-or `<host>_<target>.7z` for Windows.
+or `<host>.<target>.7z` for Windows.
 
 On Linux, extract the tarball to `/opt/x-tools`:
 ```
