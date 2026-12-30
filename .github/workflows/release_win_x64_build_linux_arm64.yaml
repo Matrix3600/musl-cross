@@ -38,7 +38,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: source-tarballs
-          path: ${{ env.CTNG_SOURCE_DIR }}
+          path: "${{ env.CTNG_SOURCE_DIR }}"
           retention-days: 1
 
   build-crosstool-ng:
@@ -101,7 +101,7 @@ jobs:
         uses: actions/download-artifact@v8
         with:
           name: source-tarballs
-          path: ${{ env.CTNG_SOURCE_DIR }}
+          path: "${{ env.CTNG_SOURCE_DIR }}"
           merge-multiple: true
       - name: Download crosstool-NG
         uses: actions/download-artifact@v8
@@ -114,8 +114,8 @@ jobs:
       - name: Upload package
         uses: actions/upload-artifact@v7
         with:
-          name: ${{ env.TOOLCHAIN_HOST_NAME }}_${{ matrix.target }}
-          path: "*_${{ matrix.target }}.7z*"
+          name: "${{ env.TOOLCHAIN_HOST_NAME }}.${{ matrix.target }}"
+          path: "*.${{ matrix.target }}.7z*"
           if-no-files-found: error
           retention-days: 1
 
@@ -134,7 +134,7 @@ jobs:
         uses: actions/download-artifact@v8
         with:
           path: release
-          pattern: "${{ env.TOOLCHAIN_HOST_NAME }}_*-*-*"
+          pattern: "${{ env.TOOLCHAIN_HOST_NAME }}.*-*-*"
           merge-multiple: true
       - name: Create release
         env:
