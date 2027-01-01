@@ -165,30 +165,65 @@ function get_host_toolchain
 		return 1
 		;;
 	esac
-	local arch="${build##*-}"
-	local name="${build}.${HOST}.tar.xz"
-	if [ ! -f "$name" ]; then
-		local url=""
-		case $HOST in
-		*-gnu)
-			url="${CROSS_GNU_URL}/gnu-cross/releases/download/${arch}-${CROSS_GNU_VER}/${name}"
-			;;
-		*-musl)
-			url="${CROSS_MUSL_URL}/musl-cross/releases/download/${arch}-${CROSS_MUSL_VER}/${name}"
-			;;
-		*-mingw32)
-			url="${CROSS_MINGW_URL}/mingw-cross/releases/download/${arch}-${CROSS_MINGW_VER}/${name}"
-			;;
-		esac
-		if ! wget -nv -nc -T 120 --tries=20 "$url"; then
-			echo "[ERROR] Host not supported (${HOST})." >&2
-			return 1
+
+	show_progress_message "Searching for the host toolchain"
+
+	local build_types="$build"
+	if [[ $build == "linux-x64" && $HOST == "x86_64-unknown-linux-gnu" ]]; then
+		# Host=generic x86-64, build=x86-64 level > 1.
+		local gcc_arch
+		gcc_arch=$(gcc -Q --help=target | grep "^[[:space:]]*-march" | awk '{print $2}')
+		if [[ $gcc_arch =~ ^x86-64-v([1-9][0-9]*)$ ]]; then
+			build_types="linux-x64v${BASH_REMATCH[1]} ${build}"
 		fi
 	fi
 
-	echo "Host toolchain: ${name}"
+	local toolchain_name=""
+	for build_type in $build_types; do
+		local name="${build_type}.${HOST}.tar.xz"
+		if [ -f "$name" ]; then
+			echo "A previously built local toolchain was found."
+			toolchain_name=$name
+			break
+		fi
+	done
+	if [ -z "$toolchain_name" ]; then
+		for build_type in $build_types; do
+			local arch="${build_type##*-}"
+			local name="${build_type}.${HOST}.tar.xz"
+			local url=""
+			case $HOST in
+			*-gnu)
+				url="${CROSS_GNU_URL}/gnu-cross/releases/download/${arch}-${CROSS_GNU_VER}"
+				;;
+			*-musl)
+				url="${CROSS_MUSL_URL}/musl-cross/releases/download/${arch}-${CROSS_MUSL_VER}"
+				;;
+			*-mingw32)
+				url="${CROSS_MINGW_URL}/mingw-cross/releases/download/${arch}-${CROSS_MINGW_VER}"
+				;;
+			*)
+				echo "[ERROR] Host not supported (${HOST})." >&2
+				return 1
+				;;
+			esac
+			if ! wget -nv -nc -T 120 --tries=20 "${url}/${name}"; then
+				continue
+			fi
+			echo "The required toolchain was downloaded from"
+			echo "${url}"
+			toolchain_name=$name
+			break
+		done
+	fi
+	if [ -z "$toolchain_name" ]; then
+		echo "[ERROR] Host not supported (${HOST})." >&2
+		return 1
+	fi
 
-	HOST_TOOLCHAIN_NAME=$name
+	echo "Host toolchain: ${toolchain_name}"
+
+	HOST_TOOLCHAIN_NAME=$toolchain_name
 }
 
 

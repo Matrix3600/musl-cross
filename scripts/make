@@ -90,7 +90,6 @@ function install_packages
 			zstd \
 		" ;;
 	esac
-
 	case $system in
 	linux)
 		sudo apt-get update
