@@ -1,0 +1,24 @@
+diff --git a/packages/libiconv/1.19.1/chksum b/packages/libiconv/1.19.1/chksum
+new file mode 100644
+index 00000000..c593ac3d
+--- /dev/null
++++ b/packages/libiconv/1.19.1/chksum
+@@ -0,0 +1,4 @@
++md5 libiconv-1.19.1.tar.gz 7f84dfb6c9d63b1604c989ad0e8b51a7
++sha1 libiconv-1.19.1.tar.gz 3f350c71067c4854cf03fac81ccd749b0be988b0
++sha256 libiconv-1.19.1.tar.gz 9a06844846d664d7122161700c10a64480d7c7bcead3091925a785b38c91edab
++sha512 libiconv-1.19.1.tar.gz 6e737df70a7f75791bb2425078488a2a630d9deb705821326e106b935114d750ba3cb14e294e29a76c306fb3b5424ae41f4adf63060674130e67bc01b12be531
+diff --git a/packages/libiconv/1.19/version.desc b/packages/libiconv/1.19.1/version.desc
+similarity index 100%
+rename from packages/libiconv/1.19/version.desc
+rename to packages/libiconv/1.19.1/version.desc
+diff --git a/packages/libiconv/1.19/chksum b/packages/libiconv/1.19/chksum
+deleted file mode 100644
+index 18528100..00000000
+--- a/packages/libiconv/1.19/chksum
++++ /dev/null
+@@ -1,4 +0,0 @@
+-md5 libiconv-1.19.tar.gz c04d0fa4cae4e9a4febc457fc00ee519
+-sha1 libiconv-1.19.tar.gz 9774032787d6446c16b66442924206cb55128254
+-sha256 libiconv-1.19.tar.gz 88dd96a8c0464eca144fc791ae60cd31cd8ee78321e67397e25fc095c4a19aa6
+-sha512 libiconv-1.19.tar.gz 1e8150f9bca907579330cd9c44ebbee46a260271fbe8f50d5ee24a39ef29c8d254505e85c3409324f7440596da711a8bd49e89f848a6be0cb3238a58c24aaecd
