@@ -149,13 +149,11 @@ jobs:
         uses: actions/download-artifact@v8
         with:
           name: crosstool-ng
-      - name: Download level-n toolchain
-        uses: actions/download-artifact@v8
-        with:
-          name: "${{ env.TOOLCHAIN_HOST_NAME_VN }}.${{ env.TOOLCHAIN_HOST }}"
       - name: Build
         run: |
+          echo "*** Source tarballs"
           ls -l "$CTNG_SOURCE_DIR"
+          echo "*** Level-n toolchains"
           ls -l ${{ env.TOOLCHAIN_HOST_NAME }}*.*.tar.xz* || true
           scripts/make_canadian "${{ env.TOOLCHAIN_HOST }}" "${{ matrix.target }}"
       - name: Upload package
