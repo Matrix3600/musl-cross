@@ -10,3 +10,4 @@ gmp-*.tar.xz | https://ftpmirror.gnu.org/gmp
 isl-*.tar.xz | https://downloads.sourceforge.net/sourceforge/libisl
 linux-6.1.*.tar.xz | https://cdn.kernel.org/pub/linux/kernel/v6.x
 musl-*.tar.gz | https://musl.libc.org/releases https://sources.buildroot.net/musl
+ncurses-*.tar.gz | https://invisible-mirror.net/archives/ncurses https://ftpmirror.gnu.org/ncurses
